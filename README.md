@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <img src="assets/banner-light.png" alt="Amaan Syed. I build AI tools that run on your own machine, not someone else's cloud. Co-founder, Dawnlight Labs. M.Tech CSE, VIT Bhopal." width="100%">
+  <img src="assets/banner-light.png" alt="Amaan Syed. I build AI tools that run on your own machine." width="100%">
 </picture>
 
 <p>
